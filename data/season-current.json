@@ -2192,6 +2192,57 @@
       "id": "20261207193943-898a07",
       "dayId": "d9-2026-12-07",
       "recordedAt": "2026-12-07T19:39:43.058Z"
+    },
+    {
+      "teams": [
+        {
+          "goals": 4,
+          "players": [
+            {
+              "player": "orkuno",
+              "score": 685,
+              "goals": 3,
+              "assists": 1,
+              "saves": 1,
+              "shots": 4
+            },
+            {
+              "player": "wicky26",
+              "score": 514,
+              "goals": 1,
+              "assists": 2,
+              "saves": 2,
+              "shots": 4
+            }
+          ]
+        },
+        {
+          "goals": 3,
+          "players": [
+            {
+              "player": "endieych",
+              "score": 583,
+              "goals": 3,
+              "assists": 0,
+              "saves": 1,
+              "shots": 5
+            },
+            {
+              "player": "damdakideli",
+              "score": 334,
+              "goals": 0,
+              "assists": 2,
+              "saves": 1,
+              "shots": 1
+            }
+          ]
+        }
+      ],
+      "winner": 0,
+      "seriesEnd": true,
+      "id": "20261207194715-430e38",
+      "dayId": "d9-2026-12-07",
+      "recordedAt": "2026-12-07T19:47:15.770Z"
     }
   ]
 }
