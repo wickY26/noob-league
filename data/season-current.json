@@ -2188,7 +2188,7 @@
         }
       ],
       "winner": 0,
-      "seriesEnd": true,
+      "seriesEnd": false,
       "id": "20261207193943-898a07",
       "dayId": "d9-2026-12-07",
       "recordedAt": "2026-12-07T19:39:43.058Z"
