@@ -43,6 +43,11 @@
       "id": "d8-2026-12-24",
       "startedAt": "2026-12-24T19:21:29.729Z",
       "endedAt": "2026-12-24T19:55:59.986Z"
+    },
+    {
+      "id": "d9-2026-12-24",
+      "startedAt": "2026-12-24T20:07:47.117Z",
+      "endedAt": null
     }
   ],
   "matches": [
@@ -1983,6 +1988,57 @@
       "id": "20261224195533-fc2b64",
       "dayId": "d8-2026-12-24",
       "recordedAt": "2026-12-24T19:55:33.951Z"
+    },
+    {
+      "teams": [
+        {
+          "goals": 5,
+          "players": [
+            {
+              "player": "wicky26",
+              "score": 1061,
+              "goals": 4,
+              "assists": 1,
+              "saves": 3,
+              "shots": 8
+            },
+            {
+              "player": "damdakideli",
+              "score": 600,
+              "goals": 1,
+              "assists": 1,
+              "saves": 3,
+              "shots": 2
+            }
+          ]
+        },
+        {
+          "goals": 4,
+          "players": [
+            {
+              "player": "endieych",
+              "score": 883,
+              "goals": 4,
+              "assists": 0,
+              "saves": 2,
+              "shots": 8
+            },
+            {
+              "player": "orkuno",
+              "score": 530,
+              "goals": 0,
+              "assists": 2,
+              "saves": 2,
+              "shots": 7
+            }
+          ]
+        }
+      ],
+      "winner": 0,
+      "seriesEnd": false,
+      "id": "20261224200747-a43cc0",
+      "dayId": "d9-2026-12-24",
+      "recordedAt": "2026-12-24T20:07:47.117Z"
     }
   ]
 }
