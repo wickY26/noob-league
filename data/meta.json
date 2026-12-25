@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:22:00.554Z",
+  "updatedAt": "2026-12-25T19:24:21.904Z",
   "players": [
     "endieych",
     "wicky26",
@@ -7,6 +7,13 @@
     "damdakideli"
   ],
   "archive": [
+    {
+      "id": 4,
+      "name": "Sezon 4",
+      "startedAt": "2026-12-09T19:52:39.611Z",
+      "endedAt": "2026-12-25T19:24:16.890Z",
+      "matches": 49
+    },
     {
       "id": 3,
       "name": "Sezon 3",
